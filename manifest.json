@@ -4,7 +4,7 @@
 	"description": "Rolling eyes fall... Install it for Peacock or replace a casual suit of your choice.",
 	"authors": ["Jojje"],
 	"version": "1.0.2",
-	"frameworkVersion": "3.0.0-beta.5",
+	"frameworkVersion": "3.0.0-rc.6",
 	"url": "https://github.com/JojjeE/h3-the-dragon",
 	"conditions": { "supportedGames": ["h3"] },
 	"data": { "contentFolders": ["1_content/base"] },
